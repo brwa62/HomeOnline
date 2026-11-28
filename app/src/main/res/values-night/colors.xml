@@ -1,0 +1,8 @@
+<resources>
+    <color name="bg">#000000</color>
+    <color name="fg">#FFFFFF</color>
+    <color name="bubble_mine">#1B4DFF</color>
+    <color name="bubble_other">#222222</color>
+    <color name="muted">#9A9A9A</color>
+    <color name="name_color">#7C9BFF</color>
+</resources>

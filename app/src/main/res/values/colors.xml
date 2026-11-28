@@ -1,0 +1,9 @@
+<resources>
+    <color name="bg">#FFFFFF</color>
+    <color name="fg">#000000</color>
+    <color name="bubble_mine">#1B4DFF</color>
+    <color name="bubble_other">#EDEDED</color>
+    <color name="muted">#777777</color>
+    <color name="name_color">#1B4DFF</color>
+    <color name="ic_launcher_background">#0530E6</color>
+</resources>
